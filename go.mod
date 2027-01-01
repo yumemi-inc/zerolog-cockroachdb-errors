@@ -1,10 +1,9 @@
 module github.com/yumemi-inc/zerolog-cockroachdb-errors
 
-go 1.21.0
+go 1.25.0
 
 require (
 	github.com/cockroachdb/errors v1.10.0
-	github.com/pkg/errors v0.9.1
 	github.com/rs/zerolog v1.30.0
 )
 
@@ -17,7 +16,8 @@ require (
 	github.com/kr/text v0.2.0 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.16 // indirect
+	github.com/pkg/errors v0.9.1 // indirect
 	github.com/rogpeppe/go-internal v1.9.0 // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
